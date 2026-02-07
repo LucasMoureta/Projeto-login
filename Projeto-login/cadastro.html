@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela de Cadastro</title>
+</head>
+<body>
+    <main class="box">
+    <div class="titulo">
+        <h1>Crie sua conta</h1>
+    </div>
+
+    <section class="input">
+        <form class="campo">
+            <p>Nome Completo</p>
+            <input type="text" id="nome" placeholder="Digite seu nome" required>
+        </form>
+        
+        <form class="campo">
+            <p>E-mail</p>
+            <input type="email" id="emailCadastro" placeholder="Ex: dev@lucas.com" required>
+        </form>
+
+        <form class="campo">
+            <p>Senha</p>
+            <input type="password" id="senhaCadastro" placeholder="Crie uma senha" required>
+        </form>
+
+        <form class="campo">
+            <p>Confirmar Senha</p>
+            <input type="password" id="confirmar-Senha" placeholder="Repita a senha" required>
+        </form>
+    </section>
+
+    <button id="btn-cadastrar" class="entrar">CADASTRAR</button>
+    
+    <section class="footer">
+        <p>Já tem conta?<a href="login.html" style="color: white;">Faça Login</a></p>
+    </section>
+</main>
+    <footer class="autor">
+        <p>Desenvolvido por Lucas Moura</p>
+    </footer>
+</body>
+    <script src="script.js"></script>
+</html>

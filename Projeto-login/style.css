@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(/Imagem/Backgroud6.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.box{
+    background: linear-gradient(rgba(0, 0, 255, 0.500),rgba(0, 255, 255, 0.500) );
+    padding: 50px;
+    border-radius: 30px;
+    backdrop-filter: blur(3px);
+    position: fixed;
+}
+
+.titulo{
+    padding: 10px;
+    color: white;
+    text-align: center;
+}
+
+.input{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+input{
+    display: flex;
+    text-align: center;
+    width: 300px;
+    padding: 3px;
+    margin-top: 10px;
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.login{
+
+    font-size: 20px;
+    color: white;
+}
+
+.senha{
+    font-size: 20px;
+    margin-top: 10px;
+    color: white;
+}
+
+.entrar{
+    margin: auto;
+    display: block;
+    width: 100px;
+    padding: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.entrar:hover{
+    background-color: rgb(203, 209, 209);
+}
+
+p{
+    display: flex;
+    justify-content: center;
+}
+
+.criar{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.btn-criar, .btn-esqueci{
+    padding: 3px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn-criar:hover, .btn-esqueci:hover{
+    background-color: rgb(203, 209, 209);
+}
+
+.autor{
+  background-color: rgba(0, 0, 0, 0.89);
+  color: white;
+  padding: 6px;
+  width: 100%;
+  margin-top: auto;
+  text-align: center;
+}
+
+.footer{
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.campo p{
+    color: white;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.online{
+    color: rgb(0, 255, 0);
+}
+
+.acesso{
+    color: white;
+}
+
+#btn-esqueci{
+    display: flex;
+    justify-content: space-between;
+}
+
+#btn-perfil{
+    width: 80px;
+}
+
